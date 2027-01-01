@@ -191,7 +191,7 @@ Both packages share the same features and Lua sources. Factorio accepts only one
 
 ## License
 
-[MIT](LICENSE) © <!-- change year start --> 2026<!-- change year end --> Factorio Center
+[MIT](LICENSE) © <!-- change year start --> 2027<!-- change year end --> Factorio Center
 
 ## Contributors
 
