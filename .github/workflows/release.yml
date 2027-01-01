@@ -35,7 +35,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.version || github.ref_name }}
           fetch-depth: 0
@@ -64,7 +64,7 @@ jobs:
           PY
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -124,7 +124,7 @@ jobs:
           PY
 
       - name: Store release packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: mod-packages-${{ steps.version.outputs.value }}
           path: dist/*.zip
@@ -148,13 +148,13 @@ jobs:
       contents: read
     steps:
       - name: Download the exact release packages
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: mod-packages-${{ needs.build-and-upload.outputs.tag }}
           path: dist
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
